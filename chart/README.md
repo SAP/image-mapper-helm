@@ -1,6 +1,6 @@
 # image-mapper
 
-![Version: 0.5.45](https://img.shields.io/badge/Version-0.5.45-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v0.4.103](https://img.shields.io/badge/AppVersion-v0.4.103-informational?style=flat-square)
+![Version: 0.5.46](https://img.shields.io/badge/Version-0.5.46-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v0.4.104](https://img.shields.io/badge/AppVersion-v0.4.104-informational?style=flat-square)
 
 A Helm chart for https://github.com/sap/image-mapper
 
