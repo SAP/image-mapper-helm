@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   image-mapper:
   - apiVersion: v2
+    appVersion: v0.4.105
+    created: "2026-12-21T07:20:46.972570128Z"
+    description: A Helm chart for https://github.com/sap/image-mapper
+    digest: f996bd1c00f0446631aa23076677ef1b8198a69de052569de33e79258a88886a
+    name: image-mapper
+    type: application
+    urls:
+    - https://github.com/SAP/image-mapper-helm/releases/download/0.5.47/image-mapper-0.5.47.tgz
+    version: 0.5.47
+  - apiVersion: v2
     appVersion: v0.4.104
     created: "2026-12-14T07:31:37.729408281Z"
     description: A Helm chart for https://github.com/sap/image-mapper
@@ -1021,4 +1031,4 @@ entries:
     urls:
     - https://github.com/SAP/image-mapper-helm/releases/download/0.4.0/image-mapper-0.4.0.tgz
     version: 0.4.0
-generated: "2026-12-14T07:31:37.728946393Z"
+generated: "2026-12-21T07:20:46.971970404Z"
